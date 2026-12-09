@@ -6,7 +6,7 @@ Ele serve para quem prospecta perfis no LinkedIn: SDRs, executivos comerciais, r
 
 Eu montei o OctoReach para o meu próprio uso, porque eu precisava de uma forma prática de trabalhar o LinkedIn sem ficar copiando e colando link por link. Ele nasceu como um projeto para quem entendia um pouco de programação. Nesta versão, ele está pronto para quem não entende nada: baixa, dois cliques, usa. O passo a passo completo está no [TUTORIAL.md](TUTORIAL.md).
 
-Repositório: https://github.com/LiaChaves/OctoReach
+Repositório: https://github.com/LiaChaves/OctoReach-1.0V
 
 ## O que ele faz
 
