@@ -1,0 +1,14 @@
+# OctoReach — instalar SOMENTE isto, num venv limpo.
+# Sem pandas / numpy: o .exe de 523 MB do contra-exemplo vinha deles.
+customtkinter>=5.2.2
+# ATENCAO: o Selenium 4.54+ carrega o Chrome por lazy import
+# (_LAZY_IMPORTS + importlib), invisivel ao PyInstaller — sem os
+# imports explicitos em Main.py e os --collect-submodules do .spec,
+# o .exe falha com "No module named 'selenium.webdriver.chrome.webdriver'".
+selenium>=4.20
+selenium-stealth>=1.0.6
+webdriver-manager>=4.0.2
+requests>=2.31
+pyperclip>=1.8.2
+# Voyager (Node, opcional mas recomendado — ver package.json):
+#   npm install   (instala @florydev/linkedin-api-voyager)
