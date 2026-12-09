@@ -1,5 +1,4 @@
 <p align="center"><img src="Octoreach LOGO OFICIAL MARY CABRAL_sem_fundo.png" alt="OctoReach" width="400"></p>
-# OctoReach
 
 Um programa para Windows que organiza o seu trabalho no LinkedIn: capturar pessoas, filtrar quem vale a pena, conectar, acompanhar as conexões e mandar mensagem em massa — tudo salvo num banco de dados local, no seu computador.
 
